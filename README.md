@@ -1,4 +1,14 @@
-# Türkiye’de Siber Güvenlik
+# Cybersecurity in Türkiye (Türkiye'de Siber Güvenlik)
+
+**About this repo:** This is a research paper I wrote in Turkish. It looks at cybersecurity and information security in Türkiye from a legal and institutional point of view: the main concepts, the laws, and the public bodies that work on this topic (for example BTK and the national cybersecurity strategy). The full text is below, in Turkish.
+
+**Contents:** 1. Giriş (Introduction) · 2. Siber Güvenlik (Cybersecurity) · 2.2. Türk Hukukunda Siber Güvenlik (Cybersecurity in Turkish law) · 4. Bilgi Güvenliği (Information security) · 5. Sonuç (Conclusion) · Kaynakça (References)
+
+**Author:** Zehra Kolsuz · **License:** [CC BY 4.0](LICENSE)
+
+---
+
+## Türkiye’de Siber Güvenlik
 
 Siber güvenlik ve bilgi güvenliği, günümüzde kritik bir öneme sahip olan ve detaylı bir şekilde incelenmesi gereken konulardır. Bu çalışmada, siber güvenlik veya daha çok bilinen bilgi güvenliğinin Türkiye'de ne durumda olduğu ve bu alanda yapılan çalışmalar ele alınmıştır. 
 
